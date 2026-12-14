@@ -313,7 +313,7 @@ QUIT;
 
 *GENERAL LINEAR MODEL;
 proc glm data=YEE.DATA1 order=freq ;
-  class Gender Age Stay_In_Current_City_Years;
+  class Gender Age Stay_In_Current_City_Years Occupation Product_Category_1 Product_Category_2 Product_Category_3;
   model Purchase=Gender Age Marital_Status Stay_In_Current_City_Years Occupation Product_Category_1 Product_Category_2 Product_Category_3;
 run;
 quit;
